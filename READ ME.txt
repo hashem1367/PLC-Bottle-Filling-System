@@ -1,0 +1,103 @@
+# PLC Bottle Filling System
+
+An industrial Bottle Filling System developed in **CODESYS** using **Structured Text (ST)** based on the **IEC 61131-3** standard.
+
+This project simulates an automated bottle filling process with an HMI interface, conveyor control, bottle detection, filling sequence, timer-based operation, and production counting.
+
+---
+
+## Features
+
+- Start and Stop control
+- Conveyor motor control
+- Bottle detection sensor
+- Automatic filling valve control
+- 5-second filling cycle using TON timer
+- Bottle counter using R_TRIG (Rising Edge Detection)
+- Counter reset function
+- Running and Stopped status indicators
+- Interactive HMI developed in CODESYS Visualization
+
+---
+
+## Software
+
+- CODESYS V3.5
+- Structured Text (ST)
+- IEC 61131-3
+- CODESYS Visualization
+
+---
+
+## Project Logic
+
+1. Press **Start** to run the conveyor.
+2. When a bottle is detected, the conveyor stops.
+3. The filling valve opens.
+4. A TON timer controls a 5-second filling process.
+5. After filling is complete:
+   - The valve closes.
+   - The bottle counter increases by one.
+   - The conveyor restarts automatically.
+6. The operator can reset the production counter using the **Reset Counter** button.
+
+---
+
+## HMI Components
+
+- Start Button
+- Stop Button
+- Bottle Detect Button
+- Reset Counter Button
+- Running Lamp
+- Stopped Lamp
+- Conveyor Motor Indicator
+- Filling Valve Indicator
+- Bottle Counter Display
+- Production Progress Bar
+
+---
+
+## PLC Concepts Used
+
+- Structured Text (ST)
+- BOOL and INT variables
+- TON Timer
+- R_TRIG Rising Edge Detection
+- Sequential Process Control
+- Industrial HMI Design
+- Process Automation
+
+---
+
+## Repository Structure
+
+```
+PLC Bottle Filling System
+│
+├── Project File
+├── README.md
+└── HMI Screenshots
+```
+
+---
+
+## Future Improvements
+
+- Emergency Stop
+- Alarm System
+- Tank Level Monitoring
+- SCADA Integration
+- Production Statistics
+- Batch Processing
+
+---
+
+## Author
+
+**Hashem Hashemnia**
+
+Automation & PLC Engineering Portfolio
+
+GitHub:
+https://github.com/hashem1367
